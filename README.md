@@ -125,7 +125,7 @@ Published in **IEEE GSEACT 2026**
 
 * Portfolio: https://abhinendhus-portfolio-db406640.base44.app/
 * LinkedIn: https://www.linkedin.com/in/abhinendhu-manoj-0b299330b/
-* GitHub: github.com/abhinendhumanoj
+* GitHub: https://github.com/abhinendhumanoj
 
 ---
 
